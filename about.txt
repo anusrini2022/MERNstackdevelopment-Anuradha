@@ -1,0 +1,5 @@
+I have created login file and check the validation and store the userin the sessin storage.
+and check the validation in the js folder validation.js after successful login it will goto
+dashboard page dashboard.html and render the data through menudata.js and payment mode through payment.js
+and image is stored in image floder
+
