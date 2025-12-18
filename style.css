@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow-y: auto;
+}
+#food-container{
+    margin-left:20px;
+    margin-top:20px;
+    overflow-y:hidden;
+    padding:20px;
+    margin-bottom:20px
+}
+
+#food-container>div {
+    
+box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+
+
+#food-container>div:hover{
+    transform: scale(1.1);
+}
+#logo,#user{
+    line-height:40px;
+}
+.header button{
+    margin:2px;
+}
+
+.header button:hover{
+    background-color: rgb(4, 4, 30);
+}
+#payment-container,#showorder{
+    margin:0 auto;
+}
+#payment-container{
+    padding :10px;
+    
+}
+#payment-container label,input ,button,div{
+    margin-bottom:20px;
+}
+#showorder button{
+    background-color:blue;
+    margin-top:200px;
+    height:50px;
+}
